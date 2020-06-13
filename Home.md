@@ -1,4 +1,4 @@
-##Welcome to the Server-Python wiki!
+#Welcome to the Server-Python wiki!
 
 Server Python Terbuat Dari Bahasa Python tentunya dari title aja bisa ditebak semua digunakan mengunakan bahasa python **90.0%**
 
@@ -20,7 +20,7 @@ Jika sudah anda juga bisa mengunnakan client untuk mencoba
 **Jika Anda Mengunakan Windows Atau Linux**
 Jalankan Request.exe aja dan tentukan cofigurasi yang diberikan
 
-##Peringatan Anda Harus Menginstall Python Untuk Menjalan Kan Nya
+#Peringatan Anda Harus Menginstall Python Untuk Menjalan Kan Nya
 
 This Script Made By TheKotekJournal ©2020
 
